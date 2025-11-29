@@ -1026,6 +1026,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## Next Steps
 
+- See [Async Runtime](13-Async-Runtime) for detailed async/Promise documentation
 - See [Grammar Syntax](04-Grammar-Syntax) for writing `.zyn` grammars
 - See [TypedAST](06-The-TypedAST) for understanding the intermediate representation
 - See [ZRTL Plugins](10-Packaging-Distribution) for creating native runtime libraries

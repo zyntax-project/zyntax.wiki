@@ -16,6 +16,7 @@ A comprehensive guide to building language frontends with ZynPEG.
 10. [Packaging & Distribution](10-Packaging-Distribution) - ZPack format, AOT linking, and distribution
 11. [HIR Builder](11-HIR-Builder) - Building HIR directly for custom backends
 12. [Embedding SDK](12-Embedding-SDK) - Embedding Zyntax in Rust applications with native calling
+13. [Async Runtime](13-Async-Runtime) - Promise-based async native runtime
 
 ## Quick Start
 
